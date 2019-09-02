@@ -1,0 +1,1 @@
+Welcome to **Codabopedia**! This is Codaborate's official wiki with all the help you need! If you have a question, send an email to me, _[info@superkidscodeclub.com](mailto:info@superkidscodeclub.com)_, then your question will be published in our docs. 
